@@ -17,7 +17,7 @@ export default function ProdutosScreen() {
 
           <TextInput style={styles.input} keyboardType="numeric" defaultValue="1" />
 
-          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Camisa adicionada!')}>
+          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Camisa adicionada ao carrinho!')}>
             <Text style={styles.txtAdd}>ADICIONAR</Text>
           </Pressable>
         </View>
@@ -32,7 +32,7 @@ export default function ProdutosScreen() {
           <Text style={styles.qtdLabel}>Quantidade: 9</Text>
 
           <TextInput style={styles.input} keyboardType="numeric" defaultValue="1" />
-          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Calça adicionada!')}>
+          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Calça adicionada ao carrinho!')}>
             <Text style={styles.txtAdd}>ADICIONAR</Text>
           </Pressable>
         </View>
@@ -48,7 +48,7 @@ export default function ProdutosScreen() {
 
           <TextInput style={styles.input} keyboardType="numeric" defaultValue="1" />
 
-          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Jaqueta adicionada!')}>
+          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Jaqueta adicionada ao carrinho!')}>
             <Text style={styles.txtAdd}>ADICIONAR</Text>
           </Pressable>
         </View>
@@ -64,7 +64,7 @@ export default function ProdutosScreen() {
 
           <TextInput style={styles.input} keyboardType="numeric" defaultValue="1" />
 
-          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Boné adicionado!')}>
+          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Boné adicionado ao carrinho!')}>
             <Text style={styles.txtAdd}>ADICIONAR</Text>
           </Pressable>
         </View>
@@ -80,7 +80,7 @@ export default function ProdutosScreen() {
 
           <TextInput style={styles.input} keyboardType="numeric" defaultValue="1" />
 
-          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Tênis adicionado!')}>
+          <Pressable style={styles.add} onPress={() => Alert.alert('Rabelo', 'Tênis adicionado ao carrinho!')}>
             <Text style={styles.txtAdd}>ADICIONAR</Text>
           </Pressable>
         </View>
