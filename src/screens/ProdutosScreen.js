@@ -11,7 +11,7 @@ export default function ProdutosScreen() {
 
           <Text style={styles.nome}>Camisa Algodão dos bom</Text>
 
-          <Text style={styles.preco}>R$ 89,90 | <Text style={styles.pix}>PIX: R$ 99,99</Text></Text>
+          <Text style={styles.preco}>R$ 89,90 | <Text style={styles.pix}>PIX: R$ 79,90</Text></Text>
 
           <Text style={styles.qtdLabel}>Quantidade:</Text>
 
@@ -27,7 +27,7 @@ export default function ProdutosScreen() {
 
           <Text style={styles.nome}>Calça Jeans </Text>
 
-          <Text style={styles.preco}>R$ 149,90 | <Text style={styles.pix}>PIX: R$ 134,91</Text></Text>
+          <Text style={styles.preco}>R$ 149,90 | <Text style={styles.pix}>PIX: R$ 135,00</Text></Text>
 
           <Text style={styles.qtdLabel}>Quantidade: 9</Text>
 
@@ -42,7 +42,7 @@ export default function ProdutosScreen() {
 
           <Text style={styles.nome}>Jaqueta Underground</Text>
 
-          <Text style={styles.preco}>R$ 299,00 | <Text style={styles.pix}>PIX: R$ 269,10</Text></Text>
+          <Text style={styles.preco}>R$ 299,00 | <Text style={styles.pix}>PIX: R$ 279,90</Text></Text>
 
           <Text style={styles.qtdLabel}>Quantidade: 5</Text>
 
@@ -58,7 +58,7 @@ export default function ProdutosScreen() {
 
           <Text style={styles.nome}>Boné Rabelo </Text>
 
-          <Text style={styles.preco}>R$ 59,90 | <Text style={styles.pix}>PIX: R$ 53,91</Text></Text>
+          <Text style={styles.preco}>R$ 59,90 | <Text style={styles.pix}>PIX: R$ 49,99</Text></Text>
 
           <Text style={styles.qtdLabel}>Quantidade: 7</Text>
 
@@ -74,7 +74,7 @@ export default function ProdutosScreen() {
 
           <Text style={styles.nome}>Tênis</Text>
 
-          <Text style={styles.preco}>R$ 219,00 | <Text style={styles.pix}>PIX: R$ 197,10</Text></Text>
+          <Text style={styles.preco}>R$ 219,00 | <Text style={styles.pix}>PIX: R$ 199,99</Text></Text>
 
           <Text style={styles.qtdLabel}>Quantidade: 4</Text>
 
