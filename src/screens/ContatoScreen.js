@@ -5,9 +5,11 @@ export default function ContatoScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.card}>
-        <Text style={styles.titulo}>CONTATO e LOCALIZAÇÃO</Text>
+        <Text style={styles.titulo}>CONTATOs e LOCALIZAÇÃO</Text>
         <Text style={styles.txt}>WhatsApp: 19 98977-3276</Text>
+         <Text style={styles.txt}>Telefone: 19 84726-4429</Text>
         <Text style={styles.txt}>Avenida da Amizade, Sumaré-Sp</Text>
+         <Text style={styles.txt}>CNPJ: 77.539.800/0001-00</Text>
         <View style={styles.linha} />
       </View>
     </View>
